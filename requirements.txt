@@ -1,7 +1,2 @@
-python 3.13.7
 watchdog==6.0.0
 colorama==0.4.6
-hashlib
-pathlib
-json
-shutil
